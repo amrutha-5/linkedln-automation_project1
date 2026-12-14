@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "linkedin-composio": {
+      "url": "https://mcp.composio.dev/your-unique-id/linkedin"
+    },
+    "linkedin-local": {
+      "command": "python",
+      "args": ["linkedin_mcp_server.py"]
+    }
+  }
+}
