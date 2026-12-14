@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gmail": {
+      "url": "https://mcp.composio.dev/your-id/gmail"
+    },
+    "linkedin": {
+      "url": "https://mcp.composio.dev/your-id/linkedin"
+    },
+    "gmail-cover-letter-local": {
+      "command": "python",
+      "args": ["gmail_linkedin_mcp_server.py"]
+    }
+  }
+}

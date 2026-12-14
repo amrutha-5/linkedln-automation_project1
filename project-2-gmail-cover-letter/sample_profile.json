@@ -1,0 +1,15 @@
+{
+  "name": "Amrutha R",
+  "headline": "Full-Stack & AI Automation Builder | Python, MCP, Web Development",
+  "email": "meghanar492@gmail.com",
+  "location": "Hyderabad, India",
+  "skills": [
+    "Python",
+    "Model Context Protocol (MCP)",
+    "REST APIs",
+    "Git & GitHub",
+    "Streamlit"
+  ],
+  "experience_summary": "Built AI workflow automations integrating LinkedIn, Gmail, ElevenLabs, and Gemini via MCP servers during the NxtWave MCP Mega Workshop.",
+  "portfolio_url": "https://github.com/amrutha-5"
+}
