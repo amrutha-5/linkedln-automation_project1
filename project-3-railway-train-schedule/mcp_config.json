@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "indian-railway-local": {
+      "command": "python",
+      "args": ["railway_mcp_server.py"]
+    }
+  }
+}
