@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ElevenLabs": {
+      "command": "python",
+      "args": ["-m", "elevenlabs_mcp", "--api-key", "${ELEVENLABS_API_KEY}"]
+    },
+    "elevenlabs-voice-local": {
+      "command": "python",
+      "args": ["elevenlabs_voice_mcp_server.py"]
+    }
+  }
+}
